@@ -1,0 +1,20 @@
+En este Wiki se mostrara la documentacion del lab que realizamos.
+
+
+En nuestro lab se evidencia una red simple la cual implementa el modelo cliente-servidor creada por medio del software de Cisco Packet Tracer y su respectiva configuracion. Se puede evidenciar la implementacion de los siguientes dispositivos:
+
+- Tres Nodos terminales los cuales son la laptop, un PC de escritorio y un servidor. 
+- Dos Nodos Intermedios, Un router y un modem (capa 3 - internet)
+- Un Mesh (PT-CLOUD)
+
+
+Se realiza la configuración de la laptop utilizando el modulo Linksys-WPC300N para permitir la conexion inalabrica al router, se conectan el cable ethernet del pc al router y este se conecta a un modem.
+
+La siguiente configuracion implica conectar el modem al PT-CLOUD por medio de un cable coaxial. Posteriormente se conecta el PT-Cloud al servidor.
+
+
+El inicio de la configuracion recide el el router al realizar la configuracion de este para que implemente el protocolo DHCP, esto entrango al GUI y habilitando este protocolo y poniendo una direccion DNS fija para posteriormente guardar la configuracion. Despues de esto se configuran los nodos terminales para que se conecten al router e implementen el modelo DHCP el cual asignara una IP a cada dispositivo con un rango especifico ej 192.168.0.x
+
+el numero x depende de la cantidad de dispositivos que hay en la red, cada equipo tendra su propio numero y cabe resaltar que el limite de numeros o dispositivos depende del router.
+
+
