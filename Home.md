@@ -29,7 +29,26 @@ Ya se habló previamente de la configuración de un servidor DNS en el router, e
 
 Al configurar el DNS no hubo muchos obstaculos ya que la configuración es bastante intuitiva por parte de la guía, y gracias a esto no generó problemas aunque es necesario tener en cuenta que el DNS debe ser configurado para que la WAN pudiese funcionar.
 
--Aca poner configuracion del Cloud-
+-Configuracion del Cloud-
+
+Para configurar la internet cloud es necesario instalar dos modulos. El PT-CLOUD-NM-1CX que nos proporciona un conector coaxial utilizado para establecer una conexión cableada al servicio del modem y el PT-CLOUD-NM-1CFE que nos habilita una interfaz de fast-Ethernet para utilizar por medios de cobre. 
+
+Para esto, se hace click en el icono de internet cloud y se accede a la pestaña Physical. Apagamos el dispositivo y arrastramos los modulos antes mencionados a los espacios vacios. Nuevamente se enciende el dispositivo.
+
+![image] 
+
+Posteriormente se identifica el puerto de origen y el puerto de destino.Vamos a la pestaña de configuración de la nube, entre las opciones se escoge CONNECTIONS y en el menú desplegable la opción Cable. En el puerto de origen se selecciona cable coaxial, en el puerto de salida ethernet y se da un click en la opción add. 
+
+![image] 
+
+Para terminar se seleccionó el tipo de proveedor. Para esto continuamos en la pestaña de configuración de la nube pero se escoge la opción INTERFACE y en el menú desplegable ethernet. Marcamos que el proveedor de red va a ser por cable.
+
+![image] 
+
+Para terminar 
+
+
+
 
 -Configuracion del Servidor-
 
@@ -57,5 +76,7 @@ Fuentes Bibliograficas:
 Microsoft. (2022, February 7). Protocolo de Configuración Dinámica de host (DHCP). Protocolo de configuración dinámica de host (DHCP). Retrieved February 23, 2022, from https://docs.microsoft.com/es-es/windows-server/networking/technologies/dhcp/dhcp-top#:~:text=El%20Protocolo%20de%20configuraci%C3%B3n%20din%C3%A1mica,la%20puerta%20de%20enlace%20predeterminada. 
 
 Cisco, A. (2019). Packet Tracer – Create a Simple Network Using Packet Tracer. Cisco Networking Academy. 
+
+Devices and modules: Other devices. (s/f). Yueplus.ink. Recuperado el 23 de febrero de 2022, de https://help.cisco.yueplus.ink/Simplified%20Chinese/devicesAndModules_others.htm
 
 
