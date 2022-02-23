@@ -5,8 +5,9 @@ En nuestro lab se evidencia una red simple la cual implementa el modelo cliente-
 
 - Tres Nodos terminales los cuales son la laptop, un PC de escritorio y un servidor. 
 - Dos Nodos Intermedios, Un router y un modem (capa 3 - internet)
-- Un Mesh (PT-CLOUD)
+- 1 Mesh (PT-CLOUD)
 
+![redLN](https://user-images.githubusercontent.com/78616272/155375197-fcdcac66-4213-4579-abc4-190d0e774ba6.jpg)
 
 Se realiza la configuración de la laptop utilizando el modulo Linksys-WPC300N para permitir la conexion inalabrica al router, se conectan el cable ethernet del pc al router y este se conecta a un modem.
 
