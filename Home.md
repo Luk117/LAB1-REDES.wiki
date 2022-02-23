@@ -15,7 +15,7 @@ Se realiza la configuración de la laptop utilizando el modulo Linksys-WPC300N p
 La siguiente configuracion implica conectar el modem al PT-CLOUD por medio de un cable coaxial. Posteriormente se conecta el PT-Cloud al servidor.
 
 
-El inicio de la configuracion recide el el router al realizar la configuracion de este para que implemente el protocolo DHCP, esto entrango al GUI y habilitando este protocolo y poniendo una direccion DNS fija para posteriormente guardar la configuracion. Despues de esto se configuran los nodos terminales para que se conecten al router e implementen el modelo DHCP el cual asignara una IP a cada dispositivo con un rango especifico ej 192.168.0.x
+El inicio de la configuracion recide el el router al realizar la configuracion de este para que implemente el protocolo DHCP, esto entrango al GUI y habilitando este protocolo y poniendo una direccion DNS fija para posteriormente guardar la configuracion. Despues de esto se configuran los nodos terminales para que se conecten al router e implementen el modelo DHCP el cual asignara una IP a cada dispositivo con un rango especifico ej 192.168.0.x. Si lo definimos de manera mas especifica: "El Protocolo de configuración dinámica de host (DHCP) es un protocolo cliente/servidor que proporciona automáticamente un host de Protocolo de Internet (IP) con su dirección IP y otra información de configuración relacionada, como la máscara de subred y la puerta de enlace predeterminada." (Microsoft, 20222)
 
 el numero x depende de la cantidad de dispositivos que hay en la red, cada equipo tendra su propio numero y cabe resaltar que el limite de numeros o dispositivos depende del router.
 
@@ -28,5 +28,16 @@ el numero x depende de la cantidad de dispositivos que hay en la red, cada equip
 Ya se habló previamente de la configuración de un servidor DNS en el router, esta configuración se hace para establecer el protocolo de resolución de nombres para la red, lo cual permite buscar una página que dirige a un servidor con una IP específica, el protocolo DNS mapea las IPs y las relaciona con nombres para así encontrar servidores fácilmente desde un navegador en la red. Cabe tener en cuenta que fué necesario conectar el Nodo Servidor al DNS del router para lograr que su nombre se relacionara con su IP. Gracias a la configuración de este servidor DNS en el router nos podemos comunicar con el Servidor que hostea una página la cual podemos encontrar con sólo el nombre.
 
 Al configurar el DNS no hubo muchos obstaculos ya que la configuración es bastante intuitiva por parte de la guía, y gracias a esto no generó problemas aunque es necesario tener en cuenta que el DNS debe ser configurado para que la WAN pudiese funcionar.
+
+<Aca poner configuracion del Cloud>
+
+<Poner configuracion del Servidor>
+
+
+Fuentes Bibliograficas:
+
+Microsoft. (2022, February 7). Protocolo de Configuración Dinámica de host (DHCP). Protocolo de configuración dinámica de host (DHCP). Retrieved February 23, 2022, from https://docs.microsoft.com/es-es/windows-server/networking/technologies/dhcp/dhcp-top#:~:text=El%20Protocolo%20de%20configuraci%C3%B3n%20din%C3%A1mica,la%20puerta%20de%20enlace%20predeterminada. 
+
+Cisco, A. (2019). Packet Tracer – Create a Simple Network Using Packet Tracer. Cisco Networking Academy. 
 
 
