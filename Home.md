@@ -31,11 +31,16 @@ Al configurar el DNS no hubo muchos obstaculos ya que la configuración es basta
 
 -Aca poner configuracion del Cloud-
 
--Poner configuracion del Servidor-
+-Configuracion del Servidor-
 
--Verificación de Conectividad-
+En el servidor se necesitan configurar dos elementos diferentes, uno es el DHCP y otro es la conexión al servidor DNS para propositos de resolución de nombres. Para configurar el servidor se entra a la pestaña GUI del equipo (un desktop virtual) y se entra a la configuración IP, en esta ventana se configura una IP estática o dictada por DHCP y la dirección del servidor DNS, así cuando busquemos la página contenida en el servidor sólo utilizamos el nombre y no la IP.
 
 ![image](https://user-images.githubusercontent.com/78450716/155377473-6a413c71-3fb6-4a6e-844f-eccc494e5d29.png)
+
+la ventana de configuración de la IP y el servidor DNS.
+
+
+-Verificación de Conectividad-
 
 la verificación de conectividad se lleva a cabo para saber si todo está en su lugar y configurado correctamente, cada dispositivo debe tener una dirección IP dictada por DHCP o puesta Manualmente para que la comunicación entre dispositivos sea satisfactoria. Para esto existen varios comandos para verificar si un dispositivo (Con un GUI que permita utilizar comandos de sistema) tiene una conexión y si el protocolo DHCP esté funcionando correctamente.
  
