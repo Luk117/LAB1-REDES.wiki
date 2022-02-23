@@ -29,9 +29,9 @@ Ya se habló previamente de la configuración de un servidor DNS en el router, e
 
 Al configurar el DNS no hubo muchos obstaculos ya que la configuración es bastante intuitiva por parte de la guía, y gracias a esto no generó problemas aunque es necesario tener en cuenta que el DNS debe ser configurado para que la WAN pudiese funcionar.
 
-<Aca poner configuracion del Cloud>
+-Aca poner configuracion del Cloud-
 
-<Poner configuracion del Servidor>
+-Poner configuracion del Servidor-
 
 
 Fuentes Bibliograficas:
