@@ -34,10 +34,13 @@ Al configurar el DNS no hubo muchos obstaculos ya que la configuración es basta
 -Poner configuracion del Servidor-
 
 -Verificación de Conectividad-
+
 ![image](https://user-images.githubusercontent.com/78450716/155377473-6a413c71-3fb6-4a6e-844f-eccc494e5d29.png)
 
-la verificación de conectividad se lleva a cabo para saber si todo está en su lugar y configurado correctamente, cada dispositivo debe tener una dirección IP dictada por DHCP o puesta Manualmente para que la comunicación entre dispositivos sea satisfactoria. Para esto existen varios comandos para verificar si un dispositivo (Con un GUI que permita utilizar comandos de sistema) tiene una conexión y si el protocolo DHCP esté funcionando correctamente. 
+la verificación de conectividad se lleva a cabo para saber si todo está en su lugar y configurado correctamente, cada dispositivo debe tener una dirección IP dictada por DHCP o puesta Manualmente para que la comunicación entre dispositivos sea satisfactoria. Para esto existen varios comandos para verificar si un dispositivo (Con un GUI que permita utilizar comandos de sistema) tiene una conexión y si el protocolo DHCP esté funcionando correctamente.
+ 
 ![image](https://user-images.githubusercontent.com/78450716/155378786-820b7a15-242a-497c-8267-d86713ace108.png)
+
 Este es el comando y el resultado esperado cuando se utiliza, esta listado el DHCP y el servidor DNS al que etá conectado el computador
 
 Fuentes Bibliograficas:
