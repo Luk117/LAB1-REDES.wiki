@@ -17,6 +17,8 @@ El inicio de la configuracion recide el el router al realizar la configuracion d
 
 el numero x depende de la cantidad de dispositivos que hay en la red, cada equipo tendra su propio numero y cabe resaltar que el limite de numeros o dispositivos depende del router.
 
-Ya se habló previamente de la configuración de un servidor DNS en el router, esta configuración se hace para establecer el protocolo de resolución de nombres para la red, lo cual permite buscar una página que dirige a un servidor con una IP específica, el protocolo DNS mapea las IPs y las relaciona con nombres para así encontrar servidores fácilmente desde un navegador en la red. Gracias a la configuración de este servidor DNS en el router nos podemos comunicar con el Servidor que hostea una página la cual podemos encontrar con sólo el nombre.
+Ya se habló previamente de la configuración de un servidor DNS en el router, esta configuración se hace para establecer el protocolo de resolución de nombres para la red, lo cual permite buscar una página que dirige a un servidor con una IP específica, el protocolo DNS mapea las IPs y las relaciona con nombres para así encontrar servidores fácilmente desde un navegador en la red. Cabe tener en cuenta que fué necesario conectar el Nodo Servidor al DNS del router para lograr que su nombre se relacionara con su IP. Gracias a la configuración de este servidor DNS en el router nos podemos comunicar con el Servidor que hostea una página la cual podemos encontrar con sólo el nombre.
+
+Al configurar el DNS no hubo muchos obstaculos ya que la configuración es bastante intuitiva por parte de la guía, y gracias a esto no generó problemas aunque es necesario tener en cuenta que el DNS debe ser configurado para que la WAN pudiese funcionar.
 
 
