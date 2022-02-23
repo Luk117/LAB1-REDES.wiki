@@ -41,7 +41,11 @@ la verificación de conectividad se lleva a cabo para saber si todo está en su 
  
 ![image](https://user-images.githubusercontent.com/78450716/155378786-820b7a15-242a-497c-8267-d86713ace108.png)
 
-Este es el comando y el resultado esperado cuando se utiliza, esta listado el DHCP y el servidor DNS al que etá conectado el computador
+Este es el comando y el resultado esperado cuando se utiliza, esta listado el DHCP y el servidor DNS al que etá conectado el computador.
+
+![image](https://user-images.githubusercontent.com/78450716/155379481-02f2a6ec-cc5f-4c59-aa1d-bc415466646e.png)
+
+Este es un comando que renueva la conexión a la red, es la mejor manera para lograr determinar si el DHCP funciona correctamente y nos puede orientar a encontrar problemas con cableado o configuraciones.
 
 Fuentes Bibliograficas:
 
