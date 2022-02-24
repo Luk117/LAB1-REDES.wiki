@@ -49,6 +49,8 @@ Para terminar se seleccionó el tipo de proveedor. Para esto continuamos en la p
 
 
 
+
+
 -Configuracion del Servidor-
 
 En el servidor se necesitan configurar dos elementos diferentes, uno es el DHCP y otro es la conexión al servidor DNS para propositos de resolución de nombres. Para configurar el servidor se entra a la pestaña GUI del equipo (un desktop virtual) y se entra a la configuración IP, en esta ventana se configura una IP estática o dictada por DHCP y la dirección del servidor DNS, así cuando busquemos la página contenida en el servidor sólo utilizamos el nombre y no la IP.
