@@ -35,7 +35,7 @@ Para configurar la internet cloud es necesario instalar dos modulos. El PT-CLOUD
 
 Para esto, se hace click en el icono de internet cloud y se accede a la pestaña Physical. Apagamos el dispositivo y arrastramos los modulos antes mencionados a los espacios vacios. Nuevamente se enciende el dispositivo.
 
-![image] 
+![image]
 
 Posteriormente se identifica el puerto de origen y el puerto de destino.Vamos a la pestaña de configuración de la nube, entre las opciones se escoge CONNECTIONS y en el menú desplegable la opción Cable. En el puerto de origen se selecciona cable coaxial, en el puerto de salida ethernet y se da un click en la opción add. 
 
