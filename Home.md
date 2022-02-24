@@ -34,8 +34,7 @@ Al configurar el DNS no hubo muchos obstaculos ya que la configuración es basta
 Para configurar la internet cloud es necesario instalar dos modulos. El PT-CLOUD-NM-1CX que nos proporciona un conector coaxial utilizado para establecer una conexión cableada al servicio del modem y el PT-CLOUD-NM-1CFE que nos habilita una interfaz de fast-Ethernet para utilizar por medios de cobre. 
 
 Para esto, se hace click en el icono de internet cloud y se accede a la pestaña Physical. Apagamos el dispositivo y arrastramos los modulos antes mencionados a los espacios vacios. Nuevamente se enciende el dispositivo.
-
-![image]
+<img width="350" alt="moduloscloudes" src="https://user-images.githubusercontent.com/78554835/155432620-e7cd74e1-42c6-4cfa-889d-aff77a58ad97.PNG">
 
 Posteriormente se identifica el puerto de origen y el puerto de destino.Vamos a la pestaña de configuración de la nube, entre las opciones se escoge CONNECTIONS y en el menú desplegable la opción Cable. En el puerto de origen se selecciona cable coaxial, en el puerto de salida ethernet y se da un click en la opción add. 
 
